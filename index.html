@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Калькулятор вкладов</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=1.1">
+  <link rel="icon" href="logo.png">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-inner">
+        <img src="logo.png" alt="Челябинвестбанк" class="logo" />
+        <h1>ЧЕЛЯБИНВЕСТБАНК</h1>
+      </div>
+      <div class="nav-item">
+        ВКЛАДЫ
+        <svg width="24" height="24"><path d="M6 9L12 15L18 9" stroke="black" stroke-width="2"/></svg>
+      </div>
+    </header>
+    <h2>КАЛЬКУЛЯТОР ВКЛАДОВ</h2>
+    <div class="content-wrapper">
+      <div class="deposit-types">
+        <div class="deposit-type active" data-type="prize">
+          <h3>"ПРИЗОВОЙ"</h3>
+          <p>Ставка <span>до 15.5%</span></p>
+          <p>Срок <span>361 дн</span></p>
+          <p>Сумма <span>от 10 000 ₽</span></p>
+        </div>
+        <div class="deposit-type" data-type="prize-plus">
+          <h3>"ПРИЗОВОЙ+"</h3>
+          <p>Ставка <span>до 16.5%</span></p>
+          <p>Срок <span>361 дн</span></p>
+          <p>Сумма <span>от 300 000 ₽</span></p>
+        </div>
+        <div class="deposit-type" data-type="prize-growth">
+          <h3>"ПРИЗОВОЙ РОСТ"</h3>
+          <p>Ставка <span>до 17.0%</span></p>
+          <p>Срок <span>361 дн</span></p>
+          <p>Сумма <span>от 700 000 ₽</span></p>
+        </div>
+        <div class="deposit-type" data-type="prize-vip">
+          <h3>"ПРИЗОВОЙ VIP"</h3>
+          <p>Ставка <span>до 17.2%</span></p>
+          <p>Срок <span>361 дн</span></p>
+          <p>Сумма <span>от 1 400 000 ₽</span></p>
+        </div>
+        <div class="deposit-type" data-type="prize-vip-plus">
+          <h3>"ПРИЗОВОЙ VIP+"</h3>
+          <p>Ставка <span>до 17.4%</span></p>
+          <p>Срок <span>361 дн</span></p>
+          <p>Сумма <span>от 3 000 000 ₽</span></p>
+        </div>
+      </div>
+      <div class="calculator">
+      <h2>"ПРИЗОВОЙ"</h2>
+      <div class="calculator-inputs top-inputs">
+        <div class="input-group">
+          <label for="term">Срок, дней</label>
+          <select id="term">
+            <option value="361">361 дн</option>
+            <option value="1111">1111 дн</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label for="replenishment">Пополнение</label>
+          <select id="replenishment">
+            <option value="none">Без пополнения</option>
+            <option value="half-month">Раз в полмесяца</option>
+            <option value="monthly">Каждый месяц</option>
+            <option value="quarterly">Раз в квартал</option>
+          </select>
+          <div id="replenishment-amount-group" class="replenishment-amount-group">
+            <label for="replenishment-amount">Сумма пополнения</label>
+            <input type="number" id="replenishment-amount" min="1000" max="1000000" step="1000" value="10000">
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Процентная ставка</label>
+          <div id="interest-rate" class="static-value">15.5%</div>
+        </div>
+      </div>
+
+      <div class="amount-slider">
+        <div class="amount-labels">
+          <span>от 10 000 ₽</span>
+          <span>до 1 000 000 ₽</span>
+        </div>
+        <input type="range" id="amount" min="10000" max="1000000" step="1000" value="250000">
+        <div id="amount-display" class="amount-display">250 000 ₽</div>
+      </div>
+
+      <div class="income">
+        <p>Ваш доход <span>без учёта изъятия</span></p>
+        <div id="total-income" class="total-income">288,325.34 ₽</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

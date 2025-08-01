@@ -1,0 +1,364 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F4F4F4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    transform: scale(0.75);
+    transform-origin: top center;
+    width: 100%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 0 20px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 70px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+    max-width: 80%;
+    height: auto;
+}
+
+.nav-item {
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+}
+
+h1 {
+    font-size: 24px;
+    font-style: italic;
+    margin-right: auto;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.deposit-types {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.deposit-type {
+    width: 220px;
+    height: 220px;
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.25);
+}
+
+.deposit-type h3 {
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.deposit-type p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.deposit-type span {
+    color: #993E42;
+    font-weight: 500;
+}
+
+.calculator {
+    background: white;
+    border: 2px solid #C8AF64;
+    border-radius: 30px;
+    padding: 15px;
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.25);
+}
+
+.calculator h2 {
+    text-align: center;
+}
+
+.calculator-inputs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    width: 30%;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    height: 32px;
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    font-style: italic;
+    padding: 0 10px;
+}
+
+.static-value {
+    width: 90%;
+    height: 32px;
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    font-style: italic;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.replenishment-amount-group {
+    margin-top: 10px;
+    display: none;
+    width: 100%;
+}
+
+.replenishment-amount-group label {
+    font-size: 16px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#replenishment-amount {
+    width: 100%;
+    height: 32px;
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    font-style: italic;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.amount-slider {
+    margin-bottom: 20px;
+    position: relative;
+    padding-top: 25px;
+}
+
+input[type="range"] {
+    width: 100%;
+    height: 6px;
+    background: #ddd;
+    border-radius: 3px;
+    appearance: none;
+    outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 18px;
+    width: 18px;
+    background: #993E42;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+    height: 18px;
+    width: 18px;
+    background: #993E42;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+.amount-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.amount-display {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    padding: 5px 15px;
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+    white-space: nowrap;
+    min-width: 120px;
+    text-align: center;
+}
+
+.income {
+    text-align: center;
+}
+
+.income p {
+    font-size: 15px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.income span {
+    color: #ACA4A4;
+}
+
+.total-income {
+    display: inline-block;
+    background: white;
+    border: 2px solid #993E42;
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 18px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+/* Мобильные стили (до 768px) */
+@media (max-width: 768px) {
+    header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+
+  .deposit-types {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрируем плашки */
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .deposit-type {
+    width: 100%; /* Ширина 90% от экрана */
+    max-width: 380px; /* Максимальная ширина */
+    height: auto;
+    padding: 15px;
+    margin: 0 auto; /* Центрирование */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Вертикальное центрирование содержимого */
+  }
+
+  /* Сохраняем оригинальные стили текста */
+  .deposit-type h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .deposit-type p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    text-align: left; /* Выравнивание текста по левому краю */
+  }
+
+  /* Контейнер для полей ввода */
+  .calculator-inputs {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Группы полей ввода */
+  .input-group {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+
+}
+
+/* Планшеты (768px-1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    transform: scale(0.85);
+  }
+  
+  .deposit-types {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .deposit-type {
+    width: 45%;
+    margin-bottom: 20px;
+  }
+
+  .replenishment-amount-group {
+        margin-top: 15px;
+    }
+    
+    #replenishment-amount {
+        width: 100%;
+    }
+
+    .logo {
+        width: 70px;
+        height: auto;
+    }
+
+
+#replenishment-amount:invalid {
+    border-color: #ff0000;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+}
+
